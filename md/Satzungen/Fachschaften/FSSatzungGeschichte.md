@@ -1,7 +1,7 @@
 ---
 title: Satzung der Fachschaft Geschichte der Rheinischen Friedrich-Wilhelms-Universität Bonn
 short: Satzung der Fachschaft Geschichte
-date:  29. Mai 2024
+date:  7. Dezember 2026
 type:  Satzung
 id:    FSSatzungGeschichte
 contains:
@@ -44,6 +44,14 @@ contains:
   puborgan: Öffentlichkeitsbeauftragte
   pubdate:  29. Mai 2024
   puburl: https://sp.uni-bonn.de/bekanntmachungen/files/2024/vsbonn_bekanntmachung_2024-37.pdf
+  ref: 11c81940de4bf1bea6efbbfc0b8fc1d2b7dcb533/md/Satzungen/Fachschaften/FSSatzungGeschichte.md
+- title: Erste Satzung zur Änderung der Satzung der Fachschaft Geschichte
+  short: Erste Satzung zur Änderung der Satzung der Fachschaft Geschichte
+  actorgan: Fachschaftsvertretung Fachschaft Geschichte
+  actdate:  16. April 2026
+  puborgan: Öffentlichkeitsbeauftragte
+  pubdate:  7. Dezember 2026
+  puburl: https://sp.uni-bonn.de/bekanntmachungen/files/2026/vsbonn_bekanntmachung_2026-78.pdf
   ref: HEAD/md/Satzungen/Fachschaften/FSSatzungGeschichte.md
 
 ---
@@ -472,9 +480,9 @@ Fachschaft.
 führt über alle Einnahmen und Ausgaben der Fachschaft ordnungsgemäß Buch.
 
 (3) Der/Die Finanzreferent*in hat zeitnah zu Beginn des Haushaltsjahres einen ausgeglichenen
-Haushaltsplan aufzustellen und diesen der FSV rechtzeitig zur Abstimmung vorzulegen. Das
-Haushaltjahr beginnt mit dem Beginn des Sommersemesters am 01. April und endet am 31. März im
-darauffolgenden Jahr.
+Haushaltsplan aufzustellen und diesen der FSV rechtzeitig zur Abstimmung vorzulegen.
+Das Haushaltsjahr beginnt am 1. Juli eines neuen Jahres und endet am 30. Juni des
+darauffolgenden Jahres.
 
 (4) Überplanmäßige oder außerplanmäßige Ausgaben sind vor Inkrafttreten eines Nachtrags zum
 Haushaltsplan, der sie vorsieht, nur dann zulässig, wenn sie unabweisbar sind. Sie sind der FSV
@@ -512,3 +520,9 @@ der Satzung sind unverzüglich und im Wortlaut dem Fachschaftenkollektiv anzuzei
 
 (5) Die jeweils gültige Version der Satzung ist durch den FSR an geeigneter Stelle im Internet zu
 veröffentlichen.
+
+
+### § 24 Übergangsbestimmungen
+
+Abweichend von § 22 Abs. 3 beginnt das Haushaltsjahr 2026 rückwirkend zum 01.04.2026
+und endet am 30.06.2026.
